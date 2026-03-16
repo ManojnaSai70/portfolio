@@ -1,0 +1,17 @@
+body {
+    background: linear-gradient(to left, rgb(53, 219, 228), rgb(213, 233, 85));
+    min-height: 100vh;
+    background-size: cover;
+}
+
+.hero {
+    color: #000;
+}
+
+.card {
+    border-radius: 15px;
+}
+
+iframe {
+    border-radius: 10px;
+}
